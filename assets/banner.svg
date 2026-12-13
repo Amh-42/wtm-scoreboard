@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="WTM ETHIOPIA · TALENT ROADMAP: What gets measured gets done.">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A4A"/><stop offset="1" stop-color="#08203A"/></linearGradient>
+  <linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#4FC2F8"/><stop offset="1" stop-color="#1DE9B6"/></linearGradient></defs>
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <g transform="translate(70 70) scale(0.9)"><g transform="translate(-170 -177)">
+    <path d="M276 185H190Q178 185 178 197V376A78 78 0 0 0 256 454H276V423H256A47 47 0 0 1 209 376V216H276Z" fill="#0076CE"/><path d="M276 185H190Q178 185 178 197V376A78 78 0 0 0 256 454H276V423H256A47 47 0 0 1 209 376V216H276Z" fill="#01BFA5" transform="rotate(180 319.5 319.5)"/>
+    <rect x="236" y="250" width="40" height="139" fill="#0076CE"/><rect x="363" y="250" width="40" height="139" fill="#01BFA5"/>
+    <path d="M236 389H276L340 272H300Z" fill="#4FC2F8"/><path d="M300 272H340L404 389H364Z" fill="#1DE9B6"/></g></g>
+  <g font-family="'Open Sans','Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="400" y="150" fill="#8FA6BE" font-size="22" font-weight="700" letter-spacing="5">WTM ETHIOPIA · TALENT ROADMAP</text>
+    <text x="398" y="232" fill="#FFFFFF" font-size="68" font-weight="800" letter-spacing="-2">What gets measured</text>
+    <text x="398" y="310" fill="url(#hl)" font-size="68" font-weight="800" letter-spacing="-2">gets done.</text></g>
+  <rect x="0" y="388" width="320" height="12" fill="#0076CE"/><rect x="320" y="388" width="320" height="12" fill="#4FC2F8"/>
+  <rect x="640" y="388" width="320" height="12" fill="#1DE9B6"/><rect x="960" y="388" width="320" height="12" fill="#01BFA5"/>
+</svg>
